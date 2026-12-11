@@ -38,14 +38,13 @@ The objective is to maximize the company's expected profit by determining:
 The company maximizes its expected profit:
 
 $$
-\max Z =
-\sum_i \sum_p a_{ip} I_i
--
-\sum_i \sum_p a_{ip} S_p
--
-\sum_i \sum_p \gamma_{ip}(V_p+C_i)
--
-\sum_p M_p O_p
+\begin{aligned}
+\max \quad Z ={}&
+\sum_i \sum_p a_{ip} I_i \\
+&- \sum_i \sum_p a_{ip} S_p \\
+&- \sum_i \sum_p \gamma_{ip}(V_p+C_i) \\
+&- \sum_p M_p O_p
+\end{aligned}
 $$
 
 The objective accounts for expected income, compensation payments, applicant-related costs, WLB costs, and fixed work-arrangement costs.
