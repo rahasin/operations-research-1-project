@@ -48,34 +48,6 @@ The project includes several computational analyses and extensions:
 | GAMS | Mathematical optimization and sensitivity analysis |
 | Python | Model implementation and computational analysis |
 
-## Repository Structure
-
-```text
-operations-research-1-project/
-│
-├── README.md
-│
-├── problem-description/
-│
-├── mathematical-model/
-│   ├── company-model/
-│   └── applicants-model/
-│
-├── implementation/
-│   ├── GAMS/
-│   │   ├── company-model/
-│   │   ├── applicants-model/
-│   │   └── sensitivity-analysis/
-│   │
-│   └── Python/
-│       ├── company-model/
-│       ├── applicants-model/
-│       └── sensitivity-analysis/
-│
-└── reports/
-    └── OR1-project-report.pdf
-```
-
 ## Team Contributions
 
 This project was originally completed as a four-member group assignment.
